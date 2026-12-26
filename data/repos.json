@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:33:59Z",
+  "updatedAt": "2026-12-26T04:31:20Z",
   "publicRepos": [
     {
       "name": "GeekMagic-Customization",
@@ -140,12 +140,12 @@
   ],
   "privateRepos": [
     {
-      "name": "marknext-vcg-mapper",
+      "name": "MARKNEXT-vcg-mapper",
       "description": "Convert Excel mapping tables into JavaScript for the ATI VCG-1 gateway (CAN, CAN FD, LIN, UDP). Unofficial.",
-      "html_url": "https://github.com/jongils/marknext-vcg-mapper",
+      "html_url": "https://github.com/jongils/MARKNEXT-vcg-mapper",
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-25T04:11:10Z"
+      "updated_at": "2026-12-26T02:41:55Z"
     },
     {
       "name": "SATK_Offline_Installation",
